@@ -1,6 +1,5 @@
 SET FOREIGN_KEY_CHECKS=0;
 TRUNCATE TABLE receiving_records;
-TRUNCATE TABLE purchase_order_items;
 TRUNCATE TABLE purchase_orders;
 TRUNCATE TABLE low_stock_alerts;
 TRUNCATE TABLE supplier_items;
